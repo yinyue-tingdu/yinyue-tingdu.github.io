@@ -1,0 +1,1 @@
+import{A as t}from"./index-Cq68owRM.js";function n(){let n=20,e=24,o=32,i=96;try{const u=t();n=u.statusBarHeight||20;const r=uni.getMenuButtonBoundingClientRect?uni.getMenuButtonBoundingClientRect():null;r&&r.top?(e=r.top,o=r.height,i=u.windowWidth-r.left+8):e=n+4}catch(u){}return{sb:n,top:e,h:o,right:i,total:e+o+8}}export{n};
